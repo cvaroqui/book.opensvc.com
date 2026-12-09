@@ -1,9 +1,13 @@
 # Keyword changes
 
-What each release of the agent added, removed and changed in its keywords. The reference itself documents v3.0.0-rc80.
+What each release of the agent added, removed and changed in its keywords. The reference itself documents v3.0.0.
 
 The 20 most recent releases are listed. The whole timeline is in `history.json`, beside this page.
 
+
+## v3.0.0
+
+No keyword changed.
 
 ## v3.0.0-rc80
 
@@ -8254,28 +8258,4 @@ If `perm` is also not set,
   - description rewritten
 - `vol/task.podman.log`
   - default: true -> false
-  - description rewritten
-
-## v3.0.0-rc52
-
-
-### Changed
-
-- `svc/DEFAULT.hard_affinity`
-  - description rewritten
-- `svc/DEFAULT.hard_anti_affinity`
-  - description rewritten
-- `svc/DEFAULT.soft_affinity`
-  - description rewritten
-- `svc/DEFAULT.soft_anti_affinity`
-  - description rewritten
-- `svc/app.simple.stop`
-  - description rewritten
-- `vol/DEFAULT.hard_affinity`
-  - description rewritten
-- `vol/DEFAULT.hard_anti_affinity`
-  - description rewritten
-- `vol/DEFAULT.soft_affinity`
-  - description rewritten
-- `vol/DEFAULT.soft_anti_affinity`
   - description rewritten
